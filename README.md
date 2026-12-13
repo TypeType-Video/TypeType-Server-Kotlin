@@ -4,6 +4,15 @@
   <p>Extraction, API, and private user data backend for TypeType.</p>
 </div>
 
+> [!WARNING]
+> This repository is archived and no longer maintained. The TypeType server is now written in Go and lives in
+> [TypeType-Server](https://github.com/TypeType-Video/TypeType-Server).
+>
+> Still running the Kotlin server? Follow
+> [Migrate to the Go server](https://typetype-video.github.io/Docs-TypeType/self-hosting/migrate-to-go): it keeps your
+> database, accounts and settings. Everything else is in the
+> [documentation](https://typetype-video.github.io/Docs-TypeType/).
+
 You want to know the current position of TypeType about AI ? Go check [this](https://github.com/TypeType-Video/TypeType/blob/dev/AI_TRANSPARENCY.md).
 
 TypeType-Server is the Kotlin/Ktor HTTP API behind TypeType. It wraps [PipePipeExtractor](https://github.com/InfinityLoop1308/PipePipeExtractor) for supported media services and stores instance and user data in PostgreSQL.
